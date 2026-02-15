@@ -20,7 +20,7 @@ export const products: Product[] = [
       'Supports immune health',
       'Freeze-dried to preserve nutrients'
     ],
-    image: '/assets/generated/product-tiles.dim_1200x800.png',
+    image: '/assets/generated/strawberry-half-on-table.dim_1200x800.png',
     badge: 'Popular',
     backendId: BigInt(1)
   },
@@ -35,7 +35,7 @@ export const products: Product[] = [
       'Anti-inflammatory properties',
       'Versatile for recipes'
     ],
-    image: '/assets/generated/product-tiles.dim_1200x800.png',
+    image: '/assets/generated/blueberry-bowl-on-table.dim_1200x800.png',
     backendId: BigInt(2)
   },
   {
@@ -49,7 +49,7 @@ export const products: Product[] = [
       'Supports bone health',
       'Mild taste, easy to blend'
     ],
-    image: '/assets/generated/product-tiles.dim_1200x800.png',
+    image: '/assets/generated/spinach-leaves-on-table.dim_1200x800.png',
     backendId: BigInt(3)
   },
   {
@@ -63,7 +63,7 @@ export const products: Product[] = [
       'Rich in dietary nitrates',
       'Earthy, slightly sweet flavor'
     ],
-    image: '/assets/generated/product-tiles.dim_1200x800.png',
+    image: '/assets/generated/beetroot-slices-on-table.dim_1200x800.png',
     badge: 'New',
     backendId: BigInt(4)
   },
@@ -78,7 +78,7 @@ export const products: Product[] = [
       'Promotes healthy skin',
       'Naturally sweet flavor'
     ],
-    image: '/assets/generated/product-tiles.dim_1200x800.png',
+    image: '/assets/generated/carrot-on-table.dim_1200x800.png',
     backendId: BigInt(5)
   },
   {
@@ -92,7 +92,7 @@ export const products: Product[] = [
       'Supports digestive health',
       'Great for smoothie bowls'
     ],
-    image: '/assets/generated/product-tiles.dim_1200x800.png',
+    image: '/assets/generated/mango-slices-on-table.dim_1200x800.png',
     backendId: BigInt(6)
   }
 ];

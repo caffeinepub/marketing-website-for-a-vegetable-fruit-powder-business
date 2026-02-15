@@ -1,11 +1,10 @@
 # Specification
 
 ## Summary
-**Goal:** Update site branding to the new business name “Nature's Blend” and replace the header/footer logo with the user-provided logo.
+**Goal:** Render the header brand logo image as a circle (instead of a square) without affecting any other images.
 
 **Planned changes:**
-- Replace the existing logo asset used by Header and Footer with the uploaded LOGO.png while keeping the same asset URL/path contract used by the UI.
-- Update all visible business name text across the site to exactly “Nature's Blend”, including logo alt text where applicable.
-- Update the browser tab/page title to “Nature's Blend”.
+- Apply circular styling (e.g., `rounded-full` / `border-radius: 9999px`) only to the header logo `<img>` located at `/html[1]/body[1]/div[1]/div[1]/header[1]/div[1]/div[1]/button[1]/img[1]`.
+- Ensure the logo remains properly sized and aligned with no distortion or overflow issues on mobile and desktop breakpoints.
 
-**User-visible outcome:** The website displays the new “Nature's Blend” name in the header, footer, and browser tab, and shows the new logo in both the header and footer without any broken image links.
+**User-visible outcome:** The logo in the header brand button appears fully circular while all other images (including the footer logo) remain unchanged.

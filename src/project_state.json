@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "projectStateVersion": 15,
+  "projectStateVersion": 29,
   "summary": "Create a clean, simple marketing website for a small vegetable and fruit powder business to showcase products and business information.",
   "architectural_notes": [
     "Email sending is currently disabled/unavailable for this project/account; any email-notification features are blocked until email support is enabled.",
@@ -11,7 +11,6 @@
     "No existing UI/dashboard to view placed orders (owner cannot currently see submitted orders without building an Orders page)."
   ],
   "isFixRequest": false,
-  "imageRequirements": "## Edit Images\n- Resize/crop the uploaded logo to a square while preserving the design (LOGO.png > logo-mark.dim_512x512.png)",
   "existing_features": [
     {
       "id": "feature-create-a-responsive-marketing-website-for-a-small-vegetable-and-fruit-powder-business-with-clear-navigation-and-the-following-pages-sections-home-hero-value-proposition-products-product-showcase-about-business-story-mission-and-contact-contact-details-simple-inquiry-form-ui",
@@ -172,6 +171,70 @@
         "REQ-23"
       ],
       "version": 1
+    },
+    {
+      "id": "feature-replace-the-marketing-site-logo-with-the-newly-uploaded-image-logo-2-png-while-keeping-the-existing-logo-asset-path-contract-used-by-the-ui-assets-generated-logo-mark-dim-512x512-png-so-the-header-and-footer-continue-to-work-without-code-changes",
+      "title": "Replace the marketing site logo with the newly uploaded image (\"logo 2.png\") while keeping the existing logo asset path contract used by the UI (\"/assets/generated/logo-mark.dim_512x512.png\") so the Header and Footer continue to work without code changes.",
+      "reqIds": [
+        "REQ-24"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-tune-the-header-branding-block-logo-nature-s-blend-wordmark-so-the-updated-logo-displays-cleanly-across-breakpoints-including-appropriate-sizing-spacing-and-alignment-without-distortion-or-overflow",
+      "title": "Tune the Header branding block (logo + \"Nature's Blend\" wordmark) so the updated logo displays cleanly across breakpoints, including appropriate sizing, spacing, and alignment without distortion or overflow.",
+      "reqIds": [
+        "REQ-25"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-tune-the-footer-brand-block-styling-so-the-updated-logo-and-nature-s-blend-text-are-visually-balanced-size-spacing-alignment-and-consistent-with-the-tuned-header-branding",
+      "title": "Tune the Footer brand block styling so the updated logo and \"Nature's Blend\" text are visually balanced (size/spacing/alignment) and consistent with the tuned Header branding.",
+      "reqIds": [
+        "REQ-26"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-only-the-image-element-at-xpath-html-1-body-1-div-1-div-1-main-1-section-2-div-1-div-2-div-1-div-1-img-1-the-first-product-card-image-in-the-products-section-so-it-displays-an-image-of-a-strawberry-cut-in-half-on-a-table-implement-this-by-adding-a-new-generated-image-asset-under-frontend-public-assets-generated-and-updating-only-the-strawberry-product-s-image-source-in-frontend-src-data-products-ts-without-changing-the-images-for-the-other-products",
+      "title": "Update ONLY the image element at XPath /html[1]/body[1]/div[1]/div[1]/main[1]/section[2]/div[1]/div[2]/div[1]/div[1]/img[1] (the first product card image in the Products section) so it displays an image of a strawberry cut in half on a table. Implement this by adding a new generated image asset under frontend/public/assets/generated and updating only the Strawberry product’s image source in frontend/src/data/products.ts, without changing the images for the other products.",
+      "reqIds": [
+        "REQ-27"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-distinct-name-matching-images-for-every-product-in-the-products-section-blueberry-spinach-beetroot-carrot-mango-and-stop-using-the-shared-placeholder-image-for-those-products",
+      "title": "Add distinct, name-matching images for every product in the Products section (Blueberry, Spinach, Beetroot, Carrot, Mango), and stop using the shared placeholder image for those products.",
+      "reqIds": [
+        "REQ-28"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-frontend-src-data-products-ts-so-each-product-s-image-field-points-to-its-own-new-generated-image-asset-under-frontend-public-assets-generated-keep-the-existing-strawberry-image-path-as-is",
+      "title": "Update frontend/src/data/products.ts so each product’s image field points to its own new generated image asset under frontend/public/assets/generated (keep the existing Strawberry image path as-is).",
+      "reqIds": [
+        "REQ-29"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-only-the-about-section-heading-text-element-at-xpath-html-1-body-1-div-1-div-1-main-1-section-3-div-1-div-1-h2-1-by-changing-it-from-about-pureharvest-to-about-nature-s-blend-implement-this-by-updating-the-about-section-title-source-in-frontend-src-data-about-ts-aboutcontent-title-without-changing-any-other-sections-text-layout-or-styling",
+      "title": "Update ONLY the About section heading text (element at XPath /html[1]/body[1]/div[1]/div[1]/main[1]/section[3]/div[1]/div[1]/h2[1]) by changing it from \"About PureHarvest\" to \"About Nature's Blend\". Implement this by updating the About section title source in frontend/src/data/about.ts (aboutContent.title) without changing any other sections, text, layout, or styling.",
+      "reqIds": [
+        "REQ-30"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-remove-only-the-footer-paragraph-at-xpath-html-1-body-1-div-1-div-1-footer-1-div-1-div-2-p-2-the-second-p-in-the-footer-bottom-bar-so-the-built-with-using-caffeine-ai-attribution-including-the-heart-icon-and-link-is-no-longer-rendered",
+      "title": "Remove ONLY the footer paragraph at XPath /html[1]/body[1]/div[1]/div[1]/footer[1]/div[1]/div[2]/p[2] (the second <p> in the footer bottom bar) so the \"Built with … using caffeine.ai\" attribution (including the Heart icon and link) is no longer rendered.",
+      "reqIds": [
+        "REQ-31"
+      ],
+      "version": 1
     }
   ],
   "new_feature_requests": [
@@ -233,6 +296,38 @@
       "id": "AR-11",
       "summary": "Update site branding: replace the logo with the provided image and change the business name to \"Nature's Blend\" across the website.",
       "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-12",
+      "summary": "Tune/adjust the site layout and styling around the newly updated logo so it displays as expected (header/footer/logo sizing/spacing as needed).",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-13",
+      "summary": "Replace the current site image with an image depicting a strawberry cut in half on a table (update the appropriate static asset and ensure it renders correctly in the UI).",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-14",
+      "summary": "Update all product card images so each product displays an image that matches its product name (replace/assign appropriate static assets for every product in the Products section).",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-15",
+      "summary": "Change the relevant square UI element (likely the logo/image/avatar in header/footer) to display as a circle instead of a square.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-16",
+      "summary": "Update ONLY the image element at XPath /html[1]/body[1]/div[1]/div[1]/header[1]/div[1]/div[1]/button[1]/img[1] (the logo image inside the header brand button) so it renders as a circle instead of a square.",
+      "reqIds": [
+        "REQ-32"
+      ],
       "status": "pending"
     }
   ],

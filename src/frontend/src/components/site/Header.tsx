@@ -79,17 +79,17 @@ export default function Header() {
     >
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-20">
-          {/* Logo */}
+          {/* Logo - Tuned for proper sizing and alignment */}
           <button
             onClick={() => scrollToSection('home')}
-            className="flex items-center gap-3 group"
+            className="brand-lockup group"
           >
             <img
               src="/assets/generated/logo-mark.dim_512x512.png"
               alt="Nature's Blend"
-              className="h-12 w-12 transition-transform group-hover:scale-105"
+              className="brand-logo"
             />
-            <span className="text-xl font-bold text-brand-primary">
+            <span className="brand-wordmark">
               Nature's Blend
             </span>
           </button>

@@ -1,69 +1,21 @@
 {
   "kind": "implementation_plan",
   "version": "1.0",
-  "title": "Update branding to “Nature's Blend” (logo, name, and page title)",
+  "title": "Make the header logo image circular",
   "requirements": [
     {
-      "id": "REQ-21",
-      "summary": "Replace Header and Footer logo image with the provided LOGO.png while keeping the existing logo URL contract used by the UI.",
+      "id": "REQ-32",
+      "summary": "Render the header brand button logo image as a circle without affecting any other images (including the footer logo).",
       "acceptanceCriteria": [
-        "The Header logo image renders the new uploaded logo instead of the previous logo.",
-        "The Footer logo image renders the new uploaded logo instead of the previous logo.",
-        "No broken image links occur; the logo still loads from the same URL currently referenced by components (e.g., /assets/generated/logo-mark.dim_512x512.png)."
-      ],
-      "file_operations": [
-        {
-          "path": "frontend/public/assets/generated/logo-mark.dim_512x512.png",
-          "operation": "create",
-          "description": "Add the resized/cropped square logo asset by converting the user-provided LOGO.png into this exact filename so the existing /assets/generated/logo-mark.dim_512x512.png references continue to work without changes."
-        },
-        {
-          "path": "frontend/src/components/site/Header.tsx",
-          "operation": "modify",
-          "description": "Confirm the Header continues to reference /assets/generated/logo-mark.dim_512x512.png for the logo src (no contract/path change) and ensure any logo-specific rendering still displays correctly with the new square logo."
-        },
-        {
-          "path": "frontend/src/components/site/Footer.tsx",
-          "operation": "modify",
-          "description": "Confirm the Footer continues to reference /assets/generated/logo-mark.dim_512x512.png for the logo src (no contract/path change) and ensure any logo-specific rendering still displays correctly with the new square logo."
-        }
-      ]
-    },
-    {
-      "id": "REQ-22",
-      "summary": "Update all visible brand/business name occurrences and relevant alt text to exactly “Nature's Blend”.",
-      "acceptanceCriteria": [
-        "Header brand text displays \"Nature's Blend\".",
-        "Footer brand text displays \"Nature's Blend\".",
-        "Footer copyright line uses \"Nature's Blend\".",
-        "Logo alt text (Header/Footer) uses \"Nature's Blend\" (or \"Nature's Blend\" + brief descriptor) rather than the old name.",
-        "No remaining visible occurrences of the old business name (e.g., \"PureHarvest\" / \"PureHarvest Powders\") appear in the UI."
+        "The header logo image renders with a fully circular mask (e.g., equivalent to Tailwind `rounded-full`).",
+        "The change applies only to the header logo <img> at the specified XPath; footer logo styling and other images remain unchanged.",
+        "The logo image remains properly sized/aligned with no visible distortion or overflow issues across common breakpoints (mobile + desktop)."
       ],
       "file_operations": [
         {
           "path": "frontend/src/components/site/Header.tsx",
           "operation": "modify",
-          "description": "Update the Header brand text to \"Nature's Blend\" and update the logo image alt text to use \"Nature's Blend\" (optionally with a brief descriptor)."
-        },
-        {
-          "path": "frontend/src/components/site/Footer.tsx",
-          "operation": "modify",
-          "description": "Update the Footer brand text to \"Nature's Blend\", update the logo image alt text to use \"Nature's Blend\" (optionally with a brief descriptor), and update the copyright line to \"Nature's Blend\". Also update any embedded fallback branding identifier string to avoid retaining the old name in code."
-        }
-      ]
-    },
-    {
-      "id": "REQ-23",
-      "summary": "Update the browser tab/page title to use “Nature's Blend”.",
-      "acceptanceCriteria": [
-        "frontend/index.html <title> includes \"Nature's Blend\".",
-        "After refresh, the browser tab title shows \"Nature's Blend\"."
-      ],
-      "file_operations": [
-        {
-          "path": "frontend/index.html",
-          "operation": "modify",
-          "description": "Change the document <title> to include \"Nature's Blend\" so the browser tab title reflects the new business name."
+          "description": "Update only the header brand button logo <img> (the one with className=\"brand-logo\") to include a circular mask (e.g., add Tailwind `rounded-full`, and if needed for clean clipping add `overflow-hidden`) while preserving existing sizing/object-fit behavior so alignment and responsiveness remain unchanged."
         }
       ]
     }

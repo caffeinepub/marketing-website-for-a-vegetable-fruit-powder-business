@@ -1,86 +1,38 @@
 {
   "kind": "build_request",
-  "title": "Update branding: new logo and business name “Nature's Blend”",
+  "title": "Make the header logo image circular",
   "priority": "normal",
   "requirements": [
     {
-      "id": "REQ-21",
-      "text": "Replace the site logo used in the Header and Footer with the user-uploaded image (LOGO.png), keeping the existing logo path contract used by the UI so no other sections break.",
+      "id": "REQ-32",
+      "text": "Update ONLY the image element at XPath /html[1]/body[1]/div[1]/div[1]/header[1]/div[1]/div[1]/button[1]/img[1] (the logo image inside the header brand button) so it renders as a circle instead of a square.",
       "target": "frontend",
       "source": {
         "messageIds": [
-          "msg-1"
+          "msg-4"
         ],
         "quotes": [
-          "change the logo to the given picture"
+          "can you make it a circle instead of square"
         ]
       },
       "acceptanceCriteria": [
-        "The Header logo image renders the new uploaded logo instead of the previous logo.",
-        "The Footer logo image renders the new uploaded logo instead of the previous logo.",
-        "No broken image links occur; the logo still loads from the same URL currently referenced by components (e.g., /assets/generated/logo-mark.dim_512x512.png)."
-      ]
-    },
-    {
-      "id": "REQ-22",
-      "text": "Update the business name shown across the website to exactly: \"Nature's Blend\" (including branding text and accessible alt text where applicable).",
-      "target": "frontend",
-      "source": {
-        "messageIds": [
-          "msg-1"
-        ],
-        "quotes": [
-          "and change the name to nature's blend"
-        ]
-      },
-      "acceptanceCriteria": [
-        "Header brand text displays \"Nature's Blend\".",
-        "Footer brand text displays \"Nature's Blend\".",
-        "Footer copyright line uses \"Nature's Blend\".",
-        "Logo alt text (Header/Footer) uses \"Nature's Blend\" (or \"Nature's Blend\" + brief descriptor) rather than the old name.",
-        "No remaining visible occurrences of the old business name (e.g., \"PureHarvest\" / \"PureHarvest Powders\") appear in the UI."
-      ]
-    },
-    {
-      "id": "REQ-23",
-      "text": "Update the browser tab/page title to use the new business name (\"Nature's Blend\").",
-      "target": "frontend",
-      "source": {
-        "messageIds": [
-          "msg-1"
-        ],
-        "quotes": [
-          "change the name to nature's blend"
-        ]
-      },
-      "acceptanceCriteria": [
-        "frontend/index.html <title> includes \"Nature's Blend\".",
-        "After refresh, the browser tab title shows \"Nature's Blend\"."
+        "The header logo image renders with a fully circular mask (e.g., equivalent to Tailwind `rounded-full`).",
+        "The change applies only to the header logo <img> at the specified XPath; footer logo styling and other images remain unchanged.",
+        "The logo image remains properly sized/aligned with no visible distortion or overflow issues across common breakpoints (mobile + desktop)."
       ]
     }
   ],
   "constraints": [
-    "Do not modify files under frontend/src/components/ui (shadcn UI components).",
-    "Do not modify immutable paths listed in SYSTEM_CONTEXT (e.g., frontend/src/hooks/useInternetIdentity.ts(x), frontend/src/hooks/useActor.ts, frontend/src/main.tsx)."
+    "Apply the change ONLY to the selected element at XPath /html[1]/body[1]/div[1]/div[1]/header[1]/div[1]/div[1]/button[1]/img[1].",
+    "Do not modify any read-only frontend paths listed as immutable.",
+    "Do not change the footer logo appearance as part of this request."
   ],
   "nonGoals": [
-    "Do not change the site theme/colors/typography beyond what is necessary to display the new logo and name.",
-    "Do not change product catalog content, ordering flow, or backend order logic."
+    "Changing the footer logo shape to a circle.",
+    "Replacing or regenerating the logo image asset."
   ],
   "imageRequirements": {
     "required": [],
-    "edits": [
-      "Resize/crop the uploaded logo to a square while preserving the design (LOGO.png > logo-mark.dim_512x512.png)"
-    ]
-  },
-  "userProfileUpdate": {
-    "goalsToAdd": [],
-    "goalsToRemove": [],
-    "preferencesToAdd": [],
-    "preferencesToRemove": [],
-    "miscToAdd": [],
-    "miscToRemove": [],
-    "fieldsToSet": {},
-    "fieldsToDelete": []
+    "edits": []
   }
 }

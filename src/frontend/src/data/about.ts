@@ -17,7 +17,7 @@ export interface AboutContent {
 }
 
 export const aboutContent: AboutContent = {
-  title: 'About PureHarvest',
+  title: "About Nature's Blend",
   subtitle: "We're passionate about bringing the power of whole foods to your daily routine.",
   story: {
     paragraph1:

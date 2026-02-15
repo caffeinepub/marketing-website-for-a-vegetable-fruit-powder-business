@@ -110,6 +110,33 @@
     }
 }
 
+@layer components {
+    /* Brand Lockup - Shared styles for Header and Footer */
+    .brand-lockup {
+        @apply flex items-center gap-3 min-w-0;
+    }
+    
+    /* Header Logo - Larger, responsive sizing with circular mask */
+    .brand-logo {
+        @apply h-10 w-10 sm:h-12 sm:w-12 flex-shrink-0 object-contain transition-transform group-hover:scale-105 rounded-full overflow-hidden;
+    }
+    
+    /* Header Wordmark - Responsive text sizing */
+    .brand-wordmark {
+        @apply text-lg sm:text-xl font-bold text-brand-primary whitespace-nowrap;
+    }
+    
+    /* Footer Logo - Slightly smaller, consistent proportions */
+    .brand-logo-footer {
+        @apply h-9 w-9 sm:h-10 sm:w-10 flex-shrink-0 object-contain;
+    }
+    
+    /* Footer Wordmark - Matches footer scale */
+    .brand-wordmark-footer {
+        @apply text-lg sm:text-xl font-bold text-brand-primary whitespace-nowrap;
+    }
+}
+
 @layer utilities {
     .text-brand-primary {
         color: oklch(var(--brand-primary));

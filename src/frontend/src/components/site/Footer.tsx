@@ -1,5 +1,3 @@
-import { Heart } from 'lucide-react';
-
 export default function Footer() {
   const scrollToSection = (id: string) => {
     const element = document.getElementById(id);
@@ -22,23 +20,19 @@ export default function Footer() {
     { id: 'contact', label: 'Contact' }
   ];
 
-  const appIdentifier = typeof window !== 'undefined' 
-    ? encodeURIComponent(window.location.hostname) 
-    : 'natures-blend';
-
   return (
     <footer className="bg-muted/30 border-t">
       <div className="container mx-auto px-4 py-12">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
-          {/* Brand */}
+          {/* Brand - Tuned for consistency with header */}
           <div>
-            <div className="flex items-center gap-3 mb-4">
+            <div className="brand-lockup mb-4">
               <img
                 src="/assets/generated/logo-mark.dim_512x512.png"
                 alt="Nature's Blend"
-                className="h-10 w-10"
+                className="brand-logo-footer"
               />
-              <span className="text-xl font-bold text-brand-primary">
+              <span className="brand-wordmark-footer">
                 Nature's Blend
               </span>
             </div>
@@ -77,17 +71,6 @@ export default function Footer() {
         {/* Bottom Bar */}
         <div className="pt-8 border-t flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-muted-foreground">
           <p>© {new Date().getFullYear()} Nature's Blend. All rights reserved.</p>
-          <p className="flex items-center gap-1">
-            Built with <Heart className="h-4 w-4 text-brand-accent fill-brand-accent" /> using{' '}
-            <a
-              href={`https://caffeine.ai/?utm_source=Caffeine-footer&utm_medium=referral&utm_content=${appIdentifier}`}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-brand-primary hover:underline"
-            >
-              caffeine.ai
-            </a>
-          </p>
         </div>
       </div>
     </footer>

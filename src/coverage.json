@@ -1,53 +1,23 @@
 {
   "kind": "coverage_report",
   "version": "1.0",
-  "generatedAt": "2026-02-15T16:02:10.820Z",
+  "generatedAt": "2026-02-15T16:58:47.307Z",
   "sources": {
     "buildRequest": true,
     "implementationPlan": true
   },
   "requirements": {
-    "total": 3,
-    "implemented": 3,
+    "total": 1,
+    "implemented": 0,
     "items": [
       {
-        "id": "REQ-21",
-        "summary": "Replace the site logo used in the Header and Footer with the user-uploaded image (LOGO.png), keeping the existing logo path contract used by the UI so no other sections break.",
-        "status": "implemented",
+        "id": "REQ-32",
+        "summary": "Update ONLY the image element at XPath /html[1]/body[1]/div[1]/div[1]/header[1]/div[1]/div[1]/button[1]/img[1] (the logo image inside the header brand button) so it renders as a circle instead of a square.",
+        "status": "missing",
         "plannedFiles": [
-          "frontend/public/assets/generated/logo-mark.dim_512x512.png",
-          "frontend/src/components/site/Header.tsx",
-          "frontend/src/components/site/Footer.tsx"
+          "frontend/src/components/site/Header.tsx"
         ],
-        "matchedFiles": [
-          "frontend/public/assets/generated/logo-mark.dim_512x512.png",
-          "frontend/src/components/site/Header.tsx",
-          "frontend/src/components/site/Footer.tsx"
-        ]
-      },
-      {
-        "id": "REQ-22",
-        "summary": "Update the business name shown across the website to exactly: \"Nature's Blend\" (including branding text and accessible alt text where applicable).",
-        "status": "implemented",
-        "plannedFiles": [
-          "frontend/src/components/site/Header.tsx",
-          "frontend/src/components/site/Footer.tsx"
-        ],
-        "matchedFiles": [
-          "frontend/src/components/site/Header.tsx",
-          "frontend/src/components/site/Footer.tsx"
-        ]
-      },
-      {
-        "id": "REQ-23",
-        "summary": "Update the browser tab/page title to use the new business name (\"Nature's Blend\").",
-        "status": "implemented",
-        "plannedFiles": [
-          "frontend/index.html"
-        ],
-        "matchedFiles": [
-          "frontend/index.html"
-        ]
+        "matchedFiles": []
       }
     ]
   },
@@ -56,10 +26,7 @@
     "feature_evidence.json",
     "frontend-file-summaries.txt",
     "frontend-implementation-plan.json",
-    "frontend/index.html",
-    "frontend/public/assets/generated/logo-mark.dim_512x512.png",
-    "frontend/src/components/site/Footer.tsx",
-    "frontend/src/components/site/Header.tsx",
+    "frontend/src/index.css",
     "project_state.json",
     "scratch/component-selection.json",
     "spec.md",

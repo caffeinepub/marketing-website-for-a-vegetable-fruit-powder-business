@@ -1,0 +1,145 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 0.75rem;
+        
+        /* Natural/Organic Color Palette - Light Mode */
+        --background: 0.99 0 0;
+        --foreground: 0.20 0 0;
+        
+        --card: 1 0 0;
+        --card-foreground: 0.20 0 0;
+        
+        --popover: 1 0 0;
+        --popover-foreground: 0.20 0 0;
+        
+        /* Primary: Deep Forest Green */
+        --primary: 0.35 0.08 155;
+        --primary-foreground: 0.99 0 0;
+        
+        /* Secondary: Warm Earth */
+        --secondary: 0.92 0.02 85;
+        --secondary-foreground: 0.25 0 0;
+        
+        /* Muted: Soft Sage */
+        --muted: 0.95 0.01 140;
+        --muted-foreground: 0.50 0.02 140;
+        
+        /* Accent: Vibrant Leaf Green */
+        --accent: 0.65 0.15 145;
+        --accent-foreground: 0.99 0 0;
+        
+        --destructive: 0.55 0.22 25;
+        --destructive-foreground: 0.99 0 0;
+        
+        --border: 0.90 0.01 140;
+        --input: 0.90 0.01 140;
+        --ring: 0.35 0.08 155;
+        
+        /* Brand Colors */
+        --brand-primary: 0.35 0.08 155;
+        --brand-accent: 0.65 0.15 145;
+        --brand-earth: 0.55 0.08 65;
+        
+        --chart-1: 0.65 0.15 145;
+        --chart-2: 0.55 0.08 65;
+        --chart-3: 0.70 0.12 85;
+        --chart-4: 0.45 0.10 155;
+        --chart-5: 0.60 0.18 35;
+    }
+
+    .dark {
+        --background: 0.15 0 0;
+        --foreground: 0.95 0 0;
+        
+        --card: 0.20 0 0;
+        --card-foreground: 0.95 0 0;
+        
+        --popover: 0.18 0 0;
+        --popover-foreground: 0.95 0 0;
+        
+        /* Primary: Bright Leaf Green */
+        --primary: 0.70 0.15 145;
+        --primary-foreground: 0.15 0 0;
+        
+        /* Secondary: Dark Earth */
+        --secondary: 0.25 0.02 85;
+        --secondary-foreground: 0.95 0 0;
+        
+        /* Muted: Dark Sage */
+        --muted: 0.25 0.02 140;
+        --muted-foreground: 0.65 0.02 140;
+        
+        /* Accent: Vibrant Green */
+        --accent: 0.65 0.15 145;
+        --accent-foreground: 0.15 0 0;
+        
+        --destructive: 0.60 0.20 25;
+        --destructive-foreground: 0.95 0 0;
+        
+        --border: 0.30 0.01 140;
+        --input: 0.30 0.01 140;
+        --ring: 0.70 0.15 145;
+        
+        /* Brand Colors */
+        --brand-primary: 0.70 0.15 145;
+        --brand-accent: 0.65 0.15 145;
+        --brand-earth: 0.60 0.10 65;
+        
+        --chart-1: 0.65 0.15 145;
+        --chart-2: 0.60 0.10 65;
+        --chart-3: 0.70 0.12 85;
+        --chart-4: 0.55 0.12 155;
+        --chart-5: 0.65 0.18 35;
+    }
+
+    * {
+        @apply border-border;
+    }
+    
+    body {
+        @apply bg-background text-foreground;
+        font-feature-settings: "rlig" 1, "calt" 1;
+    }
+    
+    html {
+        scroll-behavior: smooth;
+    }
+}
+
+@layer utilities {
+    .text-brand-primary {
+        color: oklch(var(--brand-primary));
+    }
+    
+    .text-brand-accent {
+        color: oklch(var(--brand-accent));
+    }
+    
+    .text-brand-earth {
+        color: oklch(var(--brand-earth));
+    }
+    
+    .bg-brand-primary {
+        background-color: oklch(var(--brand-primary));
+    }
+    
+    .bg-brand-accent {
+        background-color: oklch(var(--brand-accent));
+    }
+    
+    .bg-brand-earth {
+        background-color: oklch(var(--brand-earth));
+    }
+    
+    .border-brand-primary {
+        border-color: oklch(var(--brand-primary));
+    }
+    
+    .border-brand-accent {
+        border-color: oklch(var(--brand-accent));
+    }
+}

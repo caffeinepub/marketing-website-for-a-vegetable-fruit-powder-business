@@ -1,0 +1,178 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Responsive marketing site for vegetable & fruit powder business",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Build a responsive marketing site with clear navigation and Home, Products, About, and Contact sections with meaningful placeholder copy.",
+      "acceptanceCriteria": [
+        "Site has a visible header navigation that links to Home, Products, About, and Contact.",
+        "Layout is mobile-first and adapts cleanly to mobile, tablet, and desktop widths.",
+        "Each page/section has meaningful placeholder copy in English that can be replaced later."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "create",
+          "description": "Create the main marketing layout as a single-page site with anchored sections (Home, Products, About, Contact), including a responsive header navigation and section structure. Use shadcn-ui components (e.g., Button) where appropriate for consistent UI; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/site/Header.tsx",
+          "operation": "create",
+          "description": "Create a responsive header with logo and navigation links scrolling to the Home, Products, About, and Contact sections. Use shadcn-ui components (e.g., Button for mobile/menu triggers if needed) to keep styling consistent; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/site/Section.tsx",
+          "operation": "create",
+          "description": "Create a small reusable section wrapper to standardize spacing, max-width, and section headings across the site (used by Home/Products/About/Contact)."
+        },
+        {
+          "path": "frontend/src/main.tsx",
+          "operation": "modify",
+          "description": "Ensure the app mounts the newly created App component and its styling imports remain correct (App import path + global CSS import)."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Implement a product showcase that renders multiple products from a single in-code data structure with images, descriptions, and highlights.",
+      "acceptanceCriteria": [
+        "Products are rendered from a single in-code data structure (e.g., an array) so it’s easy to add/remove products.",
+        "Each product card includes name, description, highlights, and an image.",
+        "Products section is visually consistent and readable on small screens."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/data/products.ts",
+          "operation": "create",
+          "description": "Create an in-code products array (name, short description, 2–4 highlights, and image asset reference) used to render the Products section."
+        },
+        {
+          "path": "frontend/src/components/site/ProductCard.tsx",
+          "operation": "create",
+          "description": "Create a responsive product card component to render product name, description, highlights bullets, and an image. Use shadcn-ui components (e.g., Card) for consistent card styling; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/site/ProductsSection.tsx",
+          "operation": "create",
+          "description": "Create the Products section that maps over the single products data structure and renders a consistent grid/list layout that works well on small screens. Use shadcn-ui components (e.g., Card) as needed; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire the Products section into the main page flow and ensure header navigation links correctly target the Products anchor."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Add a Contact section with business contact details plus an inquiry form UI with client-side validation and a success state.",
+      "acceptanceCriteria": [
+        "Form prevents submission when required fields are empty and shows inline validation messages.",
+        "On successful submission, the UI shows a confirmation message and clears the form.",
+        "Contact details are visible even if the form is not used."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/site/ContactSection.tsx",
+          "operation": "create",
+          "description": "Create the Contact section containing visible placeholder contact details (email, phone, location) and the inquiry form UI. Use shadcn-ui components (e.g., Input, Textarea, Button, Alert) for form fields and messages; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/hooks/useContactForm.ts",
+          "operation": "create",
+          "description": "Implement a small hook for client-side validation (required fields: name, email, message), submission handling (UI-only), and success state management (clear form + show confirmation)."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire the Contact section into the main page flow and ensure header/footer links correctly target the Contact anchor."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Apply a cohesive natural/organic brand theme (colors, typography, spacing) consistently across header, buttons, cards, and section headings.",
+      "acceptanceCriteria": [
+        "Theme is applied consistently to header, buttons, cards, and section headings.",
+        "Color palette avoids blue/purple as primary brand colors.",
+        "Text contrast meets basic readability (no low-contrast body text)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "create",
+          "description": "Create global styles using Tailwind layers and CSS variables to define a warm/natural palette (greens/earth tones), typography defaults, and consistent spacing; ensure readable contrast and avoid blue/purple as primary brand colors."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Adjust Tailwind theme extensions as needed to support the natural/organic design tokens (e.g., brand color variables, section spacing utilities) and keep styling consistent across the app."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Ensure consistent usage of the theme across layout elements (header, section headings, buttons, cards) and apply shared spacing/typography conventions."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Add a standard footer with business name/tagline placeholders and navigation links to Home/Products/About/Contact, shown site-wide.",
+      "acceptanceCriteria": [
+        "Footer appears on all pages/sections.",
+        "Footer links navigate correctly to the relevant page/section.",
+        "Footer remains readable and well-spaced on mobile."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/site/Footer.tsx",
+          "operation": "create",
+          "description": "Create a responsive footer with placeholders for business name and short tagline plus links to Home/Products/About/Contact anchors. Use shadcn-ui components (e.g., Button or simple link styles consistent with theme) as appropriate; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire the Footer to render at the bottom of the marketing layout and ensure footer navigation links correctly target the section anchors."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Add required generated images under frontend/public/assets/generated and render them in the hero and product cards (plus logo mark where appropriate).",
+      "acceptanceCriteria": [
+        "Generated images exist under frontend/public/assets/generated with the specified filenames.",
+        "Home hero uses the hero image asset.",
+        "Products section uses the product imagery assets (at least one image per product card)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/assets/generated/hero-banner.dim_1600x800.png",
+          "operation": "create",
+          "description": "Add the generated hero banner image asset at this exact path and filename so it can be rendered by the Home hero section."
+        },
+        {
+          "path": "frontend/public/assets/generated/product-tiles.dim_1200x800.png",
+          "operation": "create",
+          "description": "Add the generated product tiles image asset at this exact path and filename so it can be used for product imagery (cropped/positioned per card as needed)."
+        },
+        {
+          "path": "frontend/public/assets/generated/logo-mark.dim_512x512.png",
+          "operation": "create",
+          "description": "Add the generated transparent logo mark asset at this exact path and filename so it can be used in the header/footer branding."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Update the Home hero section to render frontend/public/assets/generated/hero-banner.dim_1600x800.png and incorporate the logo mark (frontend/public/assets/generated/logo-mark.dim_512x512.png) in the header branding."
+        },
+        {
+          "path": "frontend/src/data/products.ts",
+          "operation": "modify",
+          "description": "Reference frontend/public/assets/generated/product-tiles.dim_1200x800.png (and/or per-product crops from it) in the products data so each product card renders an image."
+        }
+      ]
+    }
+  ]
+}

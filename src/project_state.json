@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Create a clean, simple marketing website for a small vegetable and fruit powder business to showcase products and business information.",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Organic fruit & vegetable powder hero banner, bright natural lighting, minimal studio background (hero-banner.dim_1600x800.png)\n- Set of 6 small product illustration tiles: strawberry powder, blueberry powder, spinach powder, beetroot powder, carrot powder, mango powder, consistent style (product-tiles.dim_1200x800.png)\n- Simple organic-style logo mark featuring leaf + powder scoop silhouette, transparent background (logo-mark.dim_512x512.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-responsive-marketing-website-for-a-small-vegetable-and-fruit-powder-business-with-clear-navigation-and-the-following-pages-sections-home-hero-value-proposition-products-product-showcase-about-business-story-mission-and-contact-contact-details-simple-inquiry-form-ui",
+      "title": "Create a responsive marketing website for a small vegetable and fruit powder business with clear navigation and the following pages/sections: Home (hero + value proposition), Products (product showcase), About (business story/mission), and Contact (contact details + simple inquiry form UI).",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-products-showcase-section-that-displays-multiple-vegetable-fruit-powder-products-with-at-minimum-product-name-short-description-key-highlights-e-g-2-4-bullet-points-and-an-image",
+      "title": "Implement a products showcase section that displays multiple vegetable/fruit powder products with at minimum: product name, short description, key highlights (e.g., 2–4 bullet points), and an image.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-contact-section-with-clearly-displayed-business-contact-details-placeholders-for-email-phone-location-and-an-inquiry-form-ui-name-email-message-with-basic-client-side-validation-and-a-success-state-after-submission",
+      "title": "Add a Contact section with clearly displayed business contact details (placeholders for email, phone, location) and an inquiry form UI (name, email, message) with basic client-side validation and a success state after submission.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-choose-and-apply-a-coherent-visual-theme-appropriate-for-a-natural-organic-food-supplement-brand-distinct-color-palette-typography-spacing-and-component-styling-and-enforce-it-consistently-across-all-pages",
+      "title": "Choose and apply a coherent visual theme appropriate for a natural/organic food supplement brand (distinct color palette, typography, spacing, and component styling) and enforce it consistently across all pages.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-standard-marketing-site-footer-content-including-placeholders-for-business-name-short-tagline-and-links-home-products-about-contact",
+      "title": "Add standard marketing-site footer content including placeholders for business name, short tagline, and links (Home/Products/About/Contact).",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-place-required-generated-images-into-the-app-as-static-assets-under-frontend-public-assets-generated-and-render-them-in-the-ui-where-appropriate-hero-image-and-product-images",
+      "title": "Place required generated images into the app as static assets under frontend/public/assets/generated and render them in the UI where appropriate (hero image and product images).",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Build a clean, simple website for a small vegetable and fruit powder business (product showcase + business info).",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Marketing website for a vegetable & fruit powder business",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

@@ -1,0 +1,125 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-responsive-marketing-website-for-a-small-vegetable-and-fruit-powder-business-with-clear-navigation-and-the-following-pages-sections-home-hero-value-proposition-products-product-showcase-about-business-story-mission-and-contact-contact-details-simple-inquiry-form-ui",
+      "featureTitle": "Create a responsive marketing website for a small vegetable and fruit powder business with clear navigation and the following pages/sections: Home (hero + value proposition), Products (product showcase), About (business story/mission), and Contact (contact details + simple inquiry form UI).",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/site/Header.tsx",
+        "frontend/src/components/site/Section.tsx",
+        "frontend/src/main.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-a-products-showcase-section-that-displays-multiple-vegetable-fruit-powder-products-with-at-minimum-product-name-short-description-key-highlights-e-g-2-4-bullet-points-and-an-image",
+      "featureTitle": "Implement a products showcase section that displays multiple vegetable/fruit powder products with at minimum: product name, short description, key highlights (e.g., 2–4 bullet points), and an image.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/site/ProductCard.tsx",
+        "frontend/src/components/site/ProductsSection.tsx",
+        "frontend/src/data/products.ts"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-contact-section-with-clearly-displayed-business-contact-details-placeholders-for-email-phone-location-and-an-inquiry-form-ui-name-email-message-with-basic-client-side-validation-and-a-success-state-after-submission",
+      "featureTitle": "Add a Contact section with clearly displayed business contact details (placeholders for email, phone, location) and an inquiry form UI (name, email, message) with basic client-side validation and a success state after submission.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/site/ContactSection.tsx",
+        "frontend/src/hooks/useContactForm.ts"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-choose-and-apply-a-coherent-visual-theme-appropriate-for-a-natural-organic-food-supplement-brand-distinct-color-palette-typography-spacing-and-component-styling-and-enforce-it-consistently-across-all-pages",
+      "featureTitle": "Choose and apply a coherent visual theme appropriate for a natural/organic food supplement brand (distinct color palette, typography, spacing, and component styling) and enforce it consistently across all pages.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-standard-marketing-site-footer-content-including-placeholders-for-business-name-short-tagline-and-links-home-products-about-contact",
+      "featureTitle": "Add standard marketing-site footer content including placeholders for business name, short tagline, and links (Home/Products/About/Contact).",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/site/Footer.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-place-required-generated-images-into-the-app-as-static-assets-under-frontend-public-assets-generated-and-render-them-in-the-ui-where-appropriate-hero-image-and-product-images",
+      "featureTitle": "Place required generated images into the app as static assets under frontend/public/assets/generated and render them in the UI where appropriate (hero image and product images).",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/data/products.ts"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "frontend/src/App.tsx": "Main application component that renders the complete marketing site layout with header, hero, products, about, contact sections, and footer.",
+  "frontend/src/components/site/Header.tsx": "Responsive header component with logo, navigation menu, smooth scrolling to sections, and mobile menu toggle functionality.",
+  "frontend/src/components/site/HeroSection.tsx": "Hero section with background image, headline, value proposition, CTA buttons, and three key feature highlights.",
+  "frontend/src/components/site/ProductsSection.tsx": "Products showcase section that renders a grid of product cards using data from the products array.",
+  "frontend/src/components/site/ProductCard.tsx": "Reusable product card component displaying product image, name, description, highlights with checkmarks, and optional badge.",
+  "frontend/src/components/site/AboutSection.tsx": "About section with company story, mission statement, and four core values displayed in a grid layout.",
+  "frontend/src/components/site/ContactSection.tsx": "Contact section with business contact information and a validated inquiry form with success state handling.",
+  "frontend/src/components/site/Section.tsx": "Reusable section wrapper component providing consistent spacing, max-width, and heading structure across all sections.",
+  "frontend/src/components/site/Footer.tsx": "Footer component with branding, quick navigation links, contact information, and required caffeine.ai attribution with UTM tracking.",
+  "frontend/src/data/products.ts": "Product data structure defining six vegetable and fruit powder products with names, descriptions, highlights, images, and optional badges.",
+  "frontend/src/hooks/useContactForm.ts": "Custom hook managing contact form state, validation (required fields, email format), submission handling, and success state with auto-reset.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder file for future React Query hooks when backend functionality is implemented.",
+  "frontend/src/index.css": "Global styles with natural/organic OKLCH color system featuring forest greens and earth tones for both light and dark modes, plus brand utility classes.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with brand color tokens, custom border radius, Inter font family, and design system utilities."
+}

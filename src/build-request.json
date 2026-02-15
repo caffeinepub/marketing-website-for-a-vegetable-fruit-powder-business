@@ -1,0 +1,142 @@
+{
+  "kind": "build_request",
+  "title": "Marketing website for a vegetable & fruit powder business",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a responsive marketing website for a small vegetable and fruit powder business with clear navigation and the following pages/sections: Home (hero + value proposition), Products (product showcase), About (business story/mission), and Contact (contact details + simple inquiry form UI).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "create a website for a small vegetable and fruit powder buisness"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Site has a visible header navigation that links to Home, Products, About, and Contact.",
+        "Layout is mobile-first and adapts cleanly to mobile, tablet, and desktop widths.",
+        "Each page/section has meaningful placeholder copy in English that can be replaced later."
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Implement a products showcase section that displays multiple vegetable/fruit powder products with at minimum: product name, short description, key highlights (e.g., 2–4 bullet points), and an image.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "create a website for a small vegetable and fruit powder buisness"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Products are rendered from a single in-code data structure (e.g., an array) so it’s easy to add/remove products.",
+        "Each product card includes name, description, highlights, and an image.",
+        "Products section is visually consistent and readable on small screens."
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Add a Contact section with clearly displayed business contact details (placeholders for email, phone, location) and an inquiry form UI (name, email, message) with basic client-side validation and a success state after submission.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "create a website for a small vegetable and fruit powder buisness"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Form prevents submission when required fields are empty and shows inline validation messages.",
+        "On successful submission, the UI shows a confirmation message and clears the form.",
+        "Contact details are visible even if the form is not used."
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Choose and apply a coherent visual theme appropriate for a natural/organic food supplement brand (distinct color palette, typography, spacing, and component styling) and enforce it consistently across all pages.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "create a website for a small vegetable and fruit powder buisness"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Theme is applied consistently to header, buttons, cards, and section headings.",
+        "Color palette avoids blue/purple as primary brand colors.",
+        "Text contrast meets basic readability (no low-contrast body text)."
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Add standard marketing-site footer content including placeholders for business name, short tagline, and links (Home/Products/About/Contact).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "create a website for a small vegetable and fruit powder buisness"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Footer appears on all pages/sections.",
+        "Footer links navigate correctly to the relevant page/section.",
+        "Footer remains readable and well-spaced on mobile."
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Place required generated images into the app as static assets under frontend/public/assets/generated and render them in the UI where appropriate (hero image and product images).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "create a website for a small vegetable and fruit powder buisness"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Generated images exist under frontend/public/assets/generated with the specified filenames.",
+        "Home hero uses the hero image asset.",
+        "Products section uses the product imagery assets (at least one image per product card)."
+      ]
+    }
+  ],
+  "constraints": [
+    "Backend must remain a single Motoko actor; do not propose additional backend services.",
+    "Do not modify files under frontend/src/components/ui or any other immutablePaths; compose existing UI components instead."
+  ],
+  "nonGoals": [
+    "E-commerce features (cart, checkout, payments, inventory management).",
+    "Third-party authentication providers (only Internet Identity is supported, but authentication is not required for this marketing site).",
+    "Real-time chat, push notifications, or external email/SMS integrations."
+  ],
+  "imageRequirements": {
+    "required": [
+      "Organic fruit & vegetable powder hero banner, bright natural lighting, minimal studio background (hero-banner.dim_1600x800.png)",
+      "Set of 6 small product illustration tiles: strawberry powder, blueberry powder, spinach powder, beetroot powder, carrot powder, mango powder, consistent style (product-tiles.dim_1200x800.png)",
+      "Simple organic-style logo mark featuring leaf + powder scoop silhouette, transparent background (logo-mark.dim_512x512.png)"
+    ],
+    "edits": []
+  },
+  "userProfileUpdate": {
+    "goalsToAdd": [],
+    "goalsToRemove": [],
+    "preferencesToAdd": [],
+    "preferencesToRemove": [],
+    "miscToAdd": [],
+    "miscToRemove": [],
+    "fieldsToSet": {},
+    "fieldsToDelete": []
+  }
+}

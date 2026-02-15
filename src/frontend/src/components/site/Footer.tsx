@@ -18,12 +18,13 @@ export default function Footer() {
     { id: 'home', label: 'Home' },
     { id: 'products', label: 'Products' },
     { id: 'about', label: 'About' },
+    { id: 'order', label: 'Order' },
     { id: 'contact', label: 'Contact' }
   ];
 
   const appIdentifier = typeof window !== 'undefined' 
     ? encodeURIComponent(window.location.hostname) 
-    : 'pureharvest-powders';
+    : 'natures-blend';
 
   return (
     <footer className="bg-muted/30 border-t">
@@ -34,11 +35,11 @@ export default function Footer() {
             <div className="flex items-center gap-3 mb-4">
               <img
                 src="/assets/generated/logo-mark.dim_512x512.png"
-                alt="PureHarvest Powders"
+                alt="Nature's Blend"
                 className="h-10 w-10"
               />
               <span className="text-xl font-bold text-brand-primary">
-                PureHarvest
+                Nature's Blend
               </span>
             </div>
             <p className="text-muted-foreground">
@@ -66,16 +67,16 @@ export default function Footer() {
           <div>
             <h3 className="font-semibold mb-4">Contact</h3>
             <div className="space-y-2 text-muted-foreground">
-              <p>hello@pureharvest.com</p>
-              <p>+1 (555) 123-4567</p>
-              <p>Portland, Oregon, USA</p>
+              <p>arvinduzumaki3@gmail.com</p>
+              <p>+917082558927</p>
+              <p>Mahendergarh, Haryana, India</p>
             </div>
           </div>
         </div>
 
         {/* Bottom Bar */}
         <div className="pt-8 border-t flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-muted-foreground">
-          <p>© {new Date().getFullYear()} PureHarvest Powders. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Nature's Blend. All rights reserved.</p>
           <p className="flex items-center gap-1">
             Built with <Heart className="h-4 w-4 text-brand-accent fill-brand-accent" /> using{' '}
             <a

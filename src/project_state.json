@@ -1,11 +1,17 @@
 {
   "schemaVersion": "1.0.0",
-  "projectStateVersion": 3,
+  "projectStateVersion": 15,
   "summary": "Create a clean, simple marketing website for a small vegetable and fruit powder business to showcase products and business information.",
-  "architectural_notes": [],
-  "known_issues": [],
+  "architectural_notes": [
+    "Email sending is currently disabled/unavailable for this project/account; any email-notification features are blocked until email support is enabled.",
+    "Orders are stored in the backend canister but there is currently no UI for viewing them; add an owner-only Orders page with access control."
+  ],
+  "known_issues": [
+    "Deployment encountered an error during build/deploy (needs investigation/logs).",
+    "No existing UI/dashboard to view placed orders (owner cannot currently see submitted orders without building an Orders page)."
+  ],
   "isFixRequest": false,
-  "imageRequirements": "## Required Images\n- Organic fruit & vegetable powder hero banner, bright natural lighting, minimal studio background (hero-banner.dim_1600x800.png)\n- Set of 6 small product illustration tiles: strawberry powder, blueberry powder, spinach powder, beetroot powder, carrot powder, mango powder, consistent style (product-tiles.dim_1200x800.png)\n- Simple organic-style logo mark featuring leaf + powder scoop silhouette, transparent background (logo-mark.dim_512x512.png)",
+  "imageRequirements": "## Edit Images\n- Resize/crop the uploaded logo to a square while preserving the design (LOGO.png > logo-mark.dim_512x512.png)",
   "existing_features": [
     {
       "id": "feature-create-a-responsive-marketing-website-for-a-small-vegetable-and-fruit-powder-business-with-clear-navigation-and-the-following-pages-sections-home-hero-value-proposition-products-product-showcase-about-business-story-mission-and-contact-contact-details-simple-inquiry-form-ui",
@@ -54,6 +60,118 @@
         "REQ-6"
       ],
       "version": 1
+    },
+    {
+      "id": "feature-add-an-in-app-how-to-make-changes-help-dialog-or-section-that-explains-in-plain-english-where-to-edit-key-site-content-in-the-codebase-including-hero-headline-subtitle-and-ctas-products-list-content-about-section-text-contact-details-and-footer-text",
+      "title": "Add an in-app \"How to make changes\" help dialog or section that explains (in plain English) where to edit key site content in the codebase, including: hero headline/subtitle and CTAs, products list content, about section text, contact details, and footer text.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-short-developer-facing-editing-guide-file-at-the-repository-root-e-g-editing-guide-md-that-mirrors-the-in-app-guidance-and-includes-a-small-checklist-of-what-to-change-for-common-updates-products-contact-info-images-theme-tokens",
+      "title": "Add a short, developer-facing editing guide file at the repository root (e.g., EDITING_GUIDE.md) that mirrors the in-app guidance and includes a small checklist of what to change for common updates (products, contact info, images, theme tokens).",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-refactor-the-about-section-so-its-editable-content-section-title-subtitle-paragraphs-and-the-list-of-value-cards-is-defined-in-a-dedicated-data-config-module-rather-than-hard-coded-inside-the-react-component-while-preserving-the-current-layout-and-the-section-anchor-id-about-used-for-navigation",
+      "title": "Refactor the About section so its editable content (section title, subtitle, paragraphs, and the list of value cards) is defined in a dedicated data/config module rather than hard-coded inside the React component, while preserving the current layout and the section anchor id \"about\" used for navigation.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-business-contact-details-shown-in-the-contact-section-to-email-arvinduzumaki3-gmail-com-phone-917082558927-and-location-mahendergarh-haryana-india-ensure-the-email-and-phone-entries-remain-clickable-links-using-the-correct-mailto-and-tel-href-values",
+      "title": "Update the business contact details shown in the Contact section to: email \"arvinduzumaki3@gmail.com\", phone \"+917082558927\", and location \"Mahendergarh, Haryana, India\". Ensure the email and phone entries remain clickable links using the correct mailto: and tel: href values.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-contact-details-shown-in-the-site-footer-contact-block-to-match-email-arvinduzumaki3-gmail-com-phone-917082558927-and-location-mahendergarh-haryana-india",
+      "title": "Update the contact details shown in the site Footer Contact block to match: email \"arvinduzumaki3@gmail.com\", phone \"+917082558927\", and location \"Mahendergarh, Haryana, India\".",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-new-order-section-to-the-marketing-site-that-provides-an-interface-for-buying-powder-by-letting-the-user-choose-a-powder-type-from-the-existing-products-list-and-specify-a-quantity-with-basic-client-side-validation-and-a-clear-success-state-after-submission",
+      "title": "Add a new \"Order\" section to the marketing site that provides an interface for buying powder by letting the user choose a powder type (from the existing products list) and specify a quantity, with basic client-side validation and a clear success state after submission.",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-site-navigation-to-include-the-new-order-section-so-users-can-easily-reach-the-purchase-interface-from-both-desktop-and-mobile-navigation-and-keep-existing-navigation-behavior-intact",
+      "title": "Update site navigation to include the new Order section so users can easily reach the purchase interface from both desktop and mobile navigation (and keep existing navigation behavior intact).",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-wire-the-frontend-order-form-submission-to-the-backend-order-creation-method-using-the-existing-actor-setup-and-handle-loading-and-error-states-in-the-ui",
+      "title": "Wire the frontend Order form submission to the backend order-creation method using the existing actor setup, and handle loading and error states in the UI.",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-order-form-ui-to-ask-the-customer-for-their-email-address-and-submit-it-with-the-order-to-the-backend",
+      "title": "Update the Order form UI to ask the customer for their email address and submit it with the order to the backend.",
+      "reqIds": [
+        "REQ-18"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-an-owner-only-orders-section-page-in-the-frontend-that-lists-placed-orders-and-is-not-visible-or-accessible-to-non-owner-users",
+      "title": "Add an owner-only Orders section/page in the frontend that lists placed orders and is not visible or accessible to non-owner users.",
+      "reqIds": [
+        "REQ-19"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-owner-authentication-controls-in-the-header-internet-identity-to-support-signing-in-out-so-the-owner-can-access-the-private-orders-view",
+      "title": "Add owner authentication controls in the header (Internet Identity) to support signing in/out so the owner can access the private Orders view.",
+      "reqIds": [
+        "REQ-20"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-replace-the-site-logo-used-in-the-header-and-footer-with-the-user-uploaded-image-logo-png-keeping-the-existing-logo-path-contract-used-by-the-ui-so-no-other-sections-break",
+      "title": "Replace the site logo used in the Header and Footer with the user-uploaded image (LOGO.png), keeping the existing logo path contract used by the UI so no other sections break.",
+      "reqIds": [
+        "REQ-21"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-business-name-shown-across-the-website-to-exactly-nature-s-blend-including-branding-text-and-accessible-alt-text-where-applicable",
+      "title": "Update the business name shown across the website to exactly: \"Nature's Blend\" (including branding text and accessible alt text where applicable).",
+      "reqIds": [
+        "REQ-22"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-browser-tab-page-title-to-use-the-new-business-name-nature-s-blend",
+      "title": "Update the browser tab/page title to use the new business name (\"Nature's Blend\").",
+      "reqIds": [
+        "REQ-23"
+      ],
+      "version": 1
     }
   ],
   "new_feature_requests": [
@@ -62,10 +180,64 @@
       "summary": "Build a clean, simple website for a small vegetable and fruit powder business (product showcase + business info).",
       "reqIds": [],
       "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Update Contact section details: email to arvinduzumaki3@gmail.com, phone to +917082558927, location to Mahendergarh, Haryana, India.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Add a purchase/order interface that lets users select powder type and specify quantity to buy.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Implement backend support for capturing submitted orders, including a canister method to create an order with the selected product id and quantity, and store orders in canister state for later retrieval.",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Add a private (owner-only) Orders page/dashboard so the business owner can view placed orders (product, quantity, timestamp), not publicly accessible.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Collect customer email on order and send order details via email notification to the business owner (requires email-sending capability).",
+      "reqIds": [],
+      "status": "blocked"
+    },
+    {
+      "id": "AR-9",
+      "summary": "Extend backend order storage to include a customer-provided email address and an order creation timestamp, and persist these fields with each order.",
+      "reqIds": [
+        "REQ-16"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-10",
+      "summary": "Add backend methods to allow the site owner to retrieve a list of placed orders (including productId, quantity, totalCents, status, customer email, and timestamp), and restrict access so only the owner can call these methods.",
+      "reqIds": [
+        "REQ-17"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-11",
+      "summary": "Update site branding: replace the logo with the provided image and change the business name to \"Nature's Blend\" across the website.",
+      "reqIds": [],
+      "status": "pending"
     }
   ],
   "gameProjectType": "none",
-  "projectName": "Marketing website for a vegetable & fruit powder business",
+  "projectName": "Nature's Blend",
   "clarification_mode": "instant",
   "clarification_rounds": 0
 }

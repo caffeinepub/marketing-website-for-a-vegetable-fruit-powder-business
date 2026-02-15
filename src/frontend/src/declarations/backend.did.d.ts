@@ -10,7 +10,34 @@ import type { ActorMethod } from '@icp-sdk/core/agent';
 import type { IDL } from '@icp-sdk/core/candid';
 import type { Principal } from '@icp-sdk/core/principal';
 
-export interface _SERVICE {}
+export interface Order {
+  'id' : bigint,
+  'status' : OrderStatus,
+  'totalCents' : bigint,
+  'createdTime' : Time,
+  'productId' : bigint,
+  'quantity' : bigint,
+  'customerEmail' : string,
+}
+export type OrderId = bigint;
+export type OrderStatus = { 'cancelled' : null } |
+  { 'pending' : null } |
+  { 'completed' : null };
+export type ProductId = bigint;
+export type Time = bigint;
+export type UserRole = { 'admin' : null } |
+  { 'user' : null } |
+  { 'guest' : null };
+export interface _SERVICE {
+  '_initializeAccessControlWithSecret' : ActorMethod<[string], undefined>,
+  'addProduct' : ActorMethod<[ProductId, string, bigint], undefined>,
+  'assignCallerUserRole' : ActorMethod<[Principal, UserRole], undefined>,
+  'createOrder' : ActorMethod<[ProductId, bigint, string], OrderId>,
+  'getAllOrders' : ActorMethod<[], Array<Order>>,
+  'getCallerUserRole' : ActorMethod<[], UserRole>,
+  'getOrdersByStatus' : ActorMethod<[OrderStatus], Array<Order>>,
+  'isCallerAdmin' : ActorMethod<[], boolean>,
+}
 export declare const idlService: IDL.ServiceClass;
 export declare const idlInitArgs: IDL.Type[];
 export declare const idlFactory: IDL.InterfaceFactory;

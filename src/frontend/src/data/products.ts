@@ -5,6 +5,7 @@ export interface Product {
   highlights: string[];
   image: string;
   badge?: string;
+  backendId: bigint;
 }
 
 export const products: Product[] = [
@@ -20,7 +21,8 @@ export const products: Product[] = [
       'Freeze-dried to preserve nutrients'
     ],
     image: '/assets/generated/product-tiles.dim_1200x800.png',
-    badge: 'Popular'
+    badge: 'Popular',
+    backendId: BigInt(1)
   },
   {
     id: 'blueberry',
@@ -33,7 +35,8 @@ export const products: Product[] = [
       'Anti-inflammatory properties',
       'Versatile for recipes'
     ],
-    image: '/assets/generated/product-tiles.dim_1200x800.png'
+    image: '/assets/generated/product-tiles.dim_1200x800.png',
+    backendId: BigInt(2)
   },
   {
     id: 'spinach',
@@ -46,7 +49,8 @@ export const products: Product[] = [
       'Supports bone health',
       'Mild taste, easy to blend'
     ],
-    image: '/assets/generated/product-tiles.dim_1200x800.png'
+    image: '/assets/generated/product-tiles.dim_1200x800.png',
+    backendId: BigInt(3)
   },
   {
     id: 'beetroot',
@@ -60,7 +64,8 @@ export const products: Product[] = [
       'Earthy, slightly sweet flavor'
     ],
     image: '/assets/generated/product-tiles.dim_1200x800.png',
-    badge: 'New'
+    badge: 'New',
+    backendId: BigInt(4)
   },
   {
     id: 'carrot',
@@ -73,7 +78,8 @@ export const products: Product[] = [
       'Promotes healthy skin',
       'Naturally sweet flavor'
     ],
-    image: '/assets/generated/product-tiles.dim_1200x800.png'
+    image: '/assets/generated/product-tiles.dim_1200x800.png',
+    backendId: BigInt(5)
   },
   {
     id: 'mango',
@@ -86,6 +92,7 @@ export const products: Product[] = [
       'Supports digestive health',
       'Great for smoothie bowls'
     ],
-    image: '/assets/generated/product-tiles.dim_1200x800.png'
+    image: '/assets/generated/product-tiles.dim_1200x800.png',
+    backendId: BigInt(6)
   }
 ];

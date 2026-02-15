@@ -16,19 +16,19 @@ export default function ContactSection() {
     {
       icon: Mail,
       label: 'Email',
-      value: 'hello@pureharvest.com',
-      href: 'mailto:hello@pureharvest.com'
+      value: 'arvinduzumaki3@gmail.com',
+      href: 'mailto:arvinduzumaki3@gmail.com'
     },
     {
       icon: Phone,
       label: 'Phone',
-      value: '+1 (555) 123-4567',
-      href: 'tel:+15551234567'
+      value: '+917082558927',
+      href: 'tel:+917082558927'
     },
     {
       icon: MapPin,
       label: 'Location',
-      value: 'Portland, Oregon, USA',
+      value: 'Mahendergarh, Haryana, India',
       href: null
     }
   ];

@@ -1,133 +1,77 @@
 {
   "kind": "build_request",
-  "title": "Marketing website for a vegetable & fruit powder business",
+  "title": "Update branding: new logo and business name “Nature's Blend”",
   "priority": "normal",
   "requirements": [
     {
-      "id": "REQ-1",
-      "text": "Create a responsive marketing website for a small vegetable and fruit powder business with clear navigation and the following pages/sections: Home (hero + value proposition), Products (product showcase), About (business story/mission), and Contact (contact details + simple inquiry form UI).",
+      "id": "REQ-21",
+      "text": "Replace the site logo used in the Header and Footer with the user-uploaded image (LOGO.png), keeping the existing logo path contract used by the UI so no other sections break.",
       "target": "frontend",
       "source": {
         "messageIds": [
           "msg-1"
         ],
         "quotes": [
-          "create a website for a small vegetable and fruit powder buisness"
+          "change the logo to the given picture"
         ]
       },
       "acceptanceCriteria": [
-        "Site has a visible header navigation that links to Home, Products, About, and Contact.",
-        "Layout is mobile-first and adapts cleanly to mobile, tablet, and desktop widths.",
-        "Each page/section has meaningful placeholder copy in English that can be replaced later."
+        "The Header logo image renders the new uploaded logo instead of the previous logo.",
+        "The Footer logo image renders the new uploaded logo instead of the previous logo.",
+        "No broken image links occur; the logo still loads from the same URL currently referenced by components (e.g., /assets/generated/logo-mark.dim_512x512.png)."
       ]
     },
     {
-      "id": "REQ-2",
-      "text": "Implement a products showcase section that displays multiple vegetable/fruit powder products with at minimum: product name, short description, key highlights (e.g., 2–4 bullet points), and an image.",
+      "id": "REQ-22",
+      "text": "Update the business name shown across the website to exactly: \"Nature's Blend\" (including branding text and accessible alt text where applicable).",
       "target": "frontend",
       "source": {
         "messageIds": [
           "msg-1"
         ],
         "quotes": [
-          "create a website for a small vegetable and fruit powder buisness"
+          "and change the name to nature's blend"
         ]
       },
       "acceptanceCriteria": [
-        "Products are rendered from a single in-code data structure (e.g., an array) so it’s easy to add/remove products.",
-        "Each product card includes name, description, highlights, and an image.",
-        "Products section is visually consistent and readable on small screens."
+        "Header brand text displays \"Nature's Blend\".",
+        "Footer brand text displays \"Nature's Blend\".",
+        "Footer copyright line uses \"Nature's Blend\".",
+        "Logo alt text (Header/Footer) uses \"Nature's Blend\" (or \"Nature's Blend\" + brief descriptor) rather than the old name.",
+        "No remaining visible occurrences of the old business name (e.g., \"PureHarvest\" / \"PureHarvest Powders\") appear in the UI."
       ]
     },
     {
-      "id": "REQ-3",
-      "text": "Add a Contact section with clearly displayed business contact details (placeholders for email, phone, location) and an inquiry form UI (name, email, message) with basic client-side validation and a success state after submission.",
+      "id": "REQ-23",
+      "text": "Update the browser tab/page title to use the new business name (\"Nature's Blend\").",
       "target": "frontend",
       "source": {
         "messageIds": [
           "msg-1"
         ],
         "quotes": [
-          "create a website for a small vegetable and fruit powder buisness"
+          "change the name to nature's blend"
         ]
       },
       "acceptanceCriteria": [
-        "Form prevents submission when required fields are empty and shows inline validation messages.",
-        "On successful submission, the UI shows a confirmation message and clears the form.",
-        "Contact details are visible even if the form is not used."
-      ]
-    },
-    {
-      "id": "REQ-4",
-      "text": "Choose and apply a coherent visual theme appropriate for a natural/organic food supplement brand (distinct color palette, typography, spacing, and component styling) and enforce it consistently across all pages.",
-      "target": "frontend",
-      "source": {
-        "messageIds": [
-          "msg-1"
-        ],
-        "quotes": [
-          "create a website for a small vegetable and fruit powder buisness"
-        ]
-      },
-      "acceptanceCriteria": [
-        "Theme is applied consistently to header, buttons, cards, and section headings.",
-        "Color palette avoids blue/purple as primary brand colors.",
-        "Text contrast meets basic readability (no low-contrast body text)."
-      ]
-    },
-    {
-      "id": "REQ-5",
-      "text": "Add standard marketing-site footer content including placeholders for business name, short tagline, and links (Home/Products/About/Contact).",
-      "target": "frontend",
-      "source": {
-        "messageIds": [
-          "msg-1"
-        ],
-        "quotes": [
-          "create a website for a small vegetable and fruit powder buisness"
-        ]
-      },
-      "acceptanceCriteria": [
-        "Footer appears on all pages/sections.",
-        "Footer links navigate correctly to the relevant page/section.",
-        "Footer remains readable and well-spaced on mobile."
-      ]
-    },
-    {
-      "id": "REQ-6",
-      "text": "Place required generated images into the app as static assets under frontend/public/assets/generated and render them in the UI where appropriate (hero image and product images).",
-      "target": "frontend",
-      "source": {
-        "messageIds": [
-          "msg-1"
-        ],
-        "quotes": [
-          "create a website for a small vegetable and fruit powder buisness"
-        ]
-      },
-      "acceptanceCriteria": [
-        "Generated images exist under frontend/public/assets/generated with the specified filenames.",
-        "Home hero uses the hero image asset.",
-        "Products section uses the product imagery assets (at least one image per product card)."
+        "frontend/index.html <title> includes \"Nature's Blend\".",
+        "After refresh, the browser tab title shows \"Nature's Blend\"."
       ]
     }
   ],
   "constraints": [
-    "Backend must remain a single Motoko actor; do not propose additional backend services.",
-    "Do not modify files under frontend/src/components/ui or any other immutablePaths; compose existing UI components instead."
+    "Do not modify files under frontend/src/components/ui (shadcn UI components).",
+    "Do not modify immutable paths listed in SYSTEM_CONTEXT (e.g., frontend/src/hooks/useInternetIdentity.ts(x), frontend/src/hooks/useActor.ts, frontend/src/main.tsx)."
   ],
   "nonGoals": [
-    "E-commerce features (cart, checkout, payments, inventory management).",
-    "Third-party authentication providers (only Internet Identity is supported, but authentication is not required for this marketing site).",
-    "Real-time chat, push notifications, or external email/SMS integrations."
+    "Do not change the site theme/colors/typography beyond what is necessary to display the new logo and name.",
+    "Do not change product catalog content, ordering flow, or backend order logic."
   ],
   "imageRequirements": {
-    "required": [
-      "Organic fruit & vegetable powder hero banner, bright natural lighting, minimal studio background (hero-banner.dim_1600x800.png)",
-      "Set of 6 small product illustration tiles: strawberry powder, blueberry powder, spinach powder, beetroot powder, carrot powder, mango powder, consistent style (product-tiles.dim_1200x800.png)",
-      "Simple organic-style logo mark featuring leaf + powder scoop silhouette, transparent background (logo-mark.dim_512x512.png)"
-    ],
-    "edits": []
+    "required": [],
+    "edits": [
+      "Resize/crop the uploaded logo to a square while preserving the design (LOGO.png > logo-mark.dim_512x512.png)"
+    ]
   },
   "userProfileUpdate": {
     "goalsToAdd": [],
